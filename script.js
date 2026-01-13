@@ -1,18 +1,24 @@
 let myLibrary = [];
 
-function Book(title, author, pages, read) {
+class Book {
+
+    constructor (title, author, pages, read) {
     this.title = title;
     this.author = author;
     this.pages = pages;
     this.read = read; 
     this.id = crypto.randomUUID();
-}
+    }
 
-Book.prototype.changeReadStatus = function() {
+    changeReadStatus () {
         
         this.read = !this.read;
         displayBooks();
     }
+}
+
+
+
 
 function addBookToLibrary(title, author, pages, read) {
     const newBook = new Book(title, author, pages, read)
