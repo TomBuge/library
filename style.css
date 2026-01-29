@@ -159,3 +159,12 @@ dialog::backdrop {
     border: 2px solid red;
     background-color: #fff0f0;
 }
+
+input:invalid {
+    border: 2px solid red;
+    background-color: #ffe6e6;
+}
+
+input:valid {
+    border: 2px solid green;
+}
